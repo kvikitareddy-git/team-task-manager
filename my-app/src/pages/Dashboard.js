@@ -84,7 +84,7 @@ export default function Dashboard() {
     <div style={styles.container}>
       {/* SIDEBAR */}
       <div style={styles.sidebar}>
-        <h2>Task Manager</h2>
+        <h2>TaskList</h2>
         <button style={styles.logout} onClick={logout}>
           Logout
         </button>

@@ -1,4 +1,4 @@
-# 🚀 Team Task Manager (Full Stack Project)
+# TaskList · Full-stack task manager
 
 **Create a task, edit it, drag it into place and remove it when you’re done.** This MERN app connects a React dashboard to an Express API and stores tasks in MongoDB.
 

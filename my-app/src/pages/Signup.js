@@ -26,7 +26,7 @@ export default function Signup() {
         animate={{ opacity: 1, y: 0 }}
         style={styles.card}
       >
-        <h2 style={styles.title}>Create Account 🚀</h2>
+        <h2 style={styles.title}>Join TaskList</h2>
 
         <div className="inputGroup">
           <input required onChange={(e) => setForm({ ...form, name: e.target.value })} />

@@ -26,7 +26,7 @@ export default function Login() {
         animate={{ opacity: 1, scale: 1 }}
         style={styles.card}
       >
-        <h2 style={styles.title}>Welcome Back 👋</h2>
+        <h2 style={styles.title}>Log in to TaskList</h2>
 
         <div className="inputGroup">
           <input required onChange={(e) => setForm({ ...form, email: e.target.value })} />
