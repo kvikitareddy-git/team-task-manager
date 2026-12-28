@@ -26,8 +26,8 @@ Use a disposable test account and sample tasks. The demo keeps accounts in serve
 You’ll need Node.js, npm and a running MongoDB instance. These commands use a local database.
 
 ```bash
-git clone https://github.com/kvikitareddy-git/team-task-manager.git
-cd team-task-manager/backend
+git clone https://github.com/kvikitareddy-git/TaskList.git
+cd TaskList/backend
 npm install
 npm install --no-save jsonwebtoken
 ```
